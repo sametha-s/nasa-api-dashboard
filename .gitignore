@@ -2,3 +2,5 @@
 *.pyo
 __pycache__/
 pyproject.toml
+notes.md
+*.env
